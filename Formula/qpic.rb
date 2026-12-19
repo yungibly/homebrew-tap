@@ -1,24 +1,24 @@
 class Qpic < Formula
   desc "Terminal image viewer you zoom and pan with the mouse"
   homepage "https://github.com/yungibly/qpic"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/yungibly/qpic/releases/download/v0.2.0/qpic-0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "2d53267bbbc7d8bb0efde5a83044d2b8fe9280fc0a46ab8fe3ddd87f474aced6"
+      url "https://github.com/yungibly/qpic/releases/download/v0.3.0/qpic-0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "5fc1a7433a93cdaf6372d675f03ae0de547450e19679b339d5ac287ceeecefd7"
     end
     on_intel do
-      url "https://github.com/yungibly/qpic/releases/download/v0.2.0/qpic-0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "8601a98fe3144f789cd203fdb3b91d9637530ec25b2b46677778d0b0df46e351"
+      url "https://github.com/yungibly/qpic/releases/download/v0.3.0/qpic-0.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "b0894f0c64d7a05a17a7afbb7925c48aa4a99ecd6247b6dd36b8db02ed22ca6c"
     end
   end
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/yungibly/qpic/releases/download/v0.2.0/qpic-0.2.0-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "305d63143da3f426c569228deff832be1d719356efdb12bc55ffeae3404d961b"
+    url "https://github.com/yungibly/qpic/releases/download/v0.3.0/qpic-0.3.0-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "93f577915132ac66c816feb59669f42a5f352e93200d525aa0c411703270f160"
   end
 
   def install
