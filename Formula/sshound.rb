@@ -2,29 +2,29 @@
 class Sshound < Formula
   desc "Play audio files from a remote shell and hear them on your own machine"
   homepage "https://github.com/yungibly/sshound"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     depends_on macos: :sonoma
 
     on_arm do
-      url "https://github.com/yungibly/sshound/releases/download/v0.2.0/sshound-0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "f2d2d0fcc81737c54818c49ced09c69ab4f97d806ca957c67e01f7f6c2850d2c"
+      url "https://github.com/yungibly/sshound/releases/download/v0.3.0/sshound-0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "73bf5037d1bc4ce2b6b0756d54d25d50051c5f7597ab0fa003cfed5c21e12b1b"
     end
     on_intel do
-      url "https://github.com/yungibly/sshound/releases/download/v0.2.0/sshound-0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "64166b645802e94b510ac681cb754bd76555091d4c289b83cf5ac1b4c14704ca"
+      url "https://github.com/yungibly/sshound/releases/download/v0.3.0/sshound-0.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "b7f2288065746b4c00914c8459a391a1607e8efaeca72c24e3a19809f8e4f781"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yungibly/sshound/releases/download/v0.2.0/sshound-0.2.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "c79ea7bdd1664e8f20935ec8ada51135a9b94b8db4aafecd96a671c55678441f"
+      url "https://github.com/yungibly/sshound/releases/download/v0.3.0/sshound-0.3.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "ca25ee94800f94f3ff9d9693eccbc725ec84aa98e2dde0249ed089d8ae869502"
     end
     on_intel do
-      url "https://github.com/yungibly/sshound/releases/download/v0.2.0/sshound-0.2.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "198ff260df7cabb78d4acd8ec9d6abcd9f30f77d1d8bb3b6abde7c2cdbbf8bb3"
+      url "https://github.com/yungibly/sshound/releases/download/v0.3.0/sshound-0.3.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "db840fd1cca5b2fbf71d054e48bce6abf1b687a0f0d94f689e547cc2263b61ba"
     end
   end
 
@@ -35,8 +35,8 @@ class Sshound < Formula
 
   def caveats
     <<~EOS
-      The player (`sshound FILE`) decodes with ffmpeg, which this formula does
-      not install:
+      Common audio formats (WAV, FLAC, MP3, OGG, AAC/MP4, ALAC, AIFF) decode
+      built-in. For other formats, install ffmpeg on the machine with the files:
         brew install ffmpeg
       The listener (`sshound listen`) does not need it.
     EOS
@@ -50,8 +50,8 @@ class Sshound < Formula
     begin
       sleep 2
       TCPSocket.open("127.0.0.1", port) do |socket|
-        socket.write "sshound2\x04brew"
-        assert_equal "sshound2", socket.read(8)
+        socket.write "sshound3\x04brew"
+        assert_equal "sshound3", socket.read(8)
       end
     ensure
       Process.kill("TERM", pid)
