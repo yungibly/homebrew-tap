@@ -2,19 +2,17 @@
 class Fastshot < Formula
   desc "Lets coding agents look at web pages with one fast command"
   homepage "https://github.com/yungibly/fastshot"
-  url "https://github.com/yungibly/fastshot/releases/download/v0.2.0/fastshot.tar.gz"
-  version "0.2.0"
-  sha256 "993d2f986da12c312bc66e87d22dc76b79cea2ba5faf53af13b8436dadf04781"
+  url "https://github.com/yungibly/fastshot/releases/download/v0.2.1/fastshot.tar.gz"
+  version "0.2.1"
+  sha256 "1b62d65b01570c3e82954f754072b0aeb22541ff708dc795448b9a4dbca401e6"
   license "MIT"
 
   depends_on :linux
-  depends_on "node"
+  depends_on "node" => :test
 
   def install
     doc.install "README.md"
     libexec.install Dir["*"]
-    # Homebrew's Node, whatever version a project puts first on PATH.
-    inreplace libexec/"bin/shot", %r{\A#!/usr/bin/env node$}, "#!#{Formula["node"].opt_bin}/node"
     bin.install_symlink libexec/"bin/shot"
   end
 
@@ -24,7 +22,8 @@ class Fastshot < Formula
 
         To look at or check a web page, use `shot URL` instead of writing a Playwright script. Run `shot guide` before your first use.
 
-      shot uses the Chromium of Playwright, or a Chrome that is installed. If you have neither:
+      shot runs on the Node that is on your PATH, 20 or newer. It uses the
+      Chromium of Playwright, or a Chrome that is installed. If you have neither:
 
         npx playwright install chromium-headless-shell
     EOS
