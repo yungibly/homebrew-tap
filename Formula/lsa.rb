@@ -1,29 +1,29 @@
 class Lsa < Formula
   desc "ls, augmented: colors, icons, and inline image thumbnails"
   homepage "https://github.com/yungibly/lsa"
-  version "0.8.0"
+  version "0.9.0"
 
   on_macos do
     depends_on macos: :sonoma
 
     on_arm do
-      url "https://github.com/yungibly/lsa/releases/download/v0.8.0/lsa-0.8.0-aarch64-apple-darwin.tar.gz"
-      sha256 "f65a642a81b4d945cb43dec8e6dc3a62a3ffe6bc88aeacec2135548dedf684ab"
+      url "https://github.com/yungibly/lsa/releases/download/v0.9.0/lsa-0.9.0-aarch64-apple-darwin.tar.gz"
+      sha256 "83555eb87a09bd7ab04cd428a1c42f61cad90765437a9a92b65b3348d1c25027"
     end
     on_intel do
-      url "https://github.com/yungibly/lsa/releases/download/v0.8.0/lsa-0.8.0-x86_64-apple-darwin.tar.gz"
-      sha256 "6191c8fae3b680cee99782ed729b8dd664d0c134ceefaf1b3644742ef9dbea70"
+      url "https://github.com/yungibly/lsa/releases/download/v0.9.0/lsa-0.9.0-x86_64-apple-darwin.tar.gz"
+      sha256 "e093f6928ecd493f1b78d1966416157e6cd9a288866b0abbaef37572253f5baf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yungibly/lsa/releases/download/v0.8.0/lsa-0.8.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "fbcf77b65243ed7b5867850313d7cf3b5b4a79fee59f630bcf7568f688b4c96d"
+      url "https://github.com/yungibly/lsa/releases/download/v0.9.0/lsa-0.9.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "046ab15525c86cce878ae4b79527ba22625627899958c4d7c06dfa72182fd021"
     end
     on_intel do
-      url "https://github.com/yungibly/lsa/releases/download/v0.8.0/lsa-0.8.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "ea67274045eb8647bd852c795be826e3ce34d310dd5a0392ebff5522a0236729"
+      url "https://github.com/yungibly/lsa/releases/download/v0.9.0/lsa-0.9.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "ac4ca6ba8efdddde17a7a205b855df60127471d94b0d16440ca504bd05650e2e"
     end
   end
 
