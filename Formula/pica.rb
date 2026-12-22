@@ -1,24 +1,24 @@
 class Pica < Formula
-  desc "Small terminal text editor with micro-style keys and live Markdown"
+  desc "Small terminal text editor with familiar keys, a file picker and live Markdown"
   homepage "https://github.com/yungibly/pica"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/yungibly/pica/releases/download/v0.4.0/pica-0.4.0-aarch64-apple-darwin.tar.gz"
-      sha256 "3ec94e352a30e9eb5e42900e52c00aa45747c6bbdb58de934be806e83bfa16f2"
+      url "https://github.com/yungibly/pica/releases/download/v0.5.0/pica-0.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "a87ee586af1f2c0646a63ee9380ee24f77442b63415f95812d1dc2d91a709393"
     end
     on_intel do
-      url "https://github.com/yungibly/pica/releases/download/v0.4.0/pica-0.4.0-x86_64-apple-darwin.tar.gz"
-      sha256 "327c900a1b3c435efcd5e1ce6b20efff4fb5cd51efa39bc62dc283dcacabc09f"
+      url "https://github.com/yungibly/pica/releases/download/v0.5.0/pica-0.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "1d12e3dea9cf6f009d2e2da489cca682900f90b950eb8ce4ca4fd4d1b628ca54"
     end
   end
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/yungibly/pica/releases/download/v0.4.0/pica-0.4.0-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "6db1b103d9a6c4eaea299c1d3fffe6021836678716bdca2146770d31a9d0d276"
+    url "https://github.com/yungibly/pica/releases/download/v0.5.0/pica-0.5.0-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "afc2b70cd4aa5e22bddd37de0327a65c4f5a0589e3011541c6c4931a85caecbc"
   end
 
   def install
