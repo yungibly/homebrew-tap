@@ -2,29 +2,29 @@
 class Sshound < Formula
   desc "Play audio files from a remote shell and hear them on your own machine"
   homepage "https://github.com/yungibly/sshound"
-  version "0.4.0"
+  version "0.4.1"
 
   on_macos do
     depends_on macos: :sonoma
 
     on_arm do
-      url "https://github.com/yungibly/sshound/releases/download/v0.4.0/sshound-0.4.0-aarch64-apple-darwin.tar.gz"
-      sha256 "d6022f32afc7a78cf4bbac8df20f5b647949c70552d3998111b356b4e9a0de0e"
+      url "https://github.com/yungibly/sshound/releases/download/v0.4.1/sshound-0.4.1-aarch64-apple-darwin.tar.gz"
+      sha256 "ecbc6030920a52de22e1d476d4f584590b94e13de48bf00a3c232ca1cae4478f"
     end
     on_intel do
-      url "https://github.com/yungibly/sshound/releases/download/v0.4.0/sshound-0.4.0-x86_64-apple-darwin.tar.gz"
-      sha256 "c8635684be486807fa1f53bb71074766b9ba38c2c1e23331290a0f9e802f36d6"
+      url "https://github.com/yungibly/sshound/releases/download/v0.4.1/sshound-0.4.1-x86_64-apple-darwin.tar.gz"
+      sha256 "1bb6a95d7679518d3035f65655bde7c3cba0f22d70f4c86e11b361f7c76646c4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yungibly/sshound/releases/download/v0.4.0/sshound-0.4.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "81cd1f820866b73f52f1c71c8da79b69b026d9287e178027d9ecae98037d3a8f"
+      url "https://github.com/yungibly/sshound/releases/download/v0.4.1/sshound-0.4.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "777ea55664e1ffc3fb419c994b77ab2ba564298bebf391b251ca02538051e034"
     end
     on_intel do
-      url "https://github.com/yungibly/sshound/releases/download/v0.4.0/sshound-0.4.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "ed3a5173f95c61628867146b4724d0d52eee7ba53e2a2e2dfdbe5686368a5786"
+      url "https://github.com/yungibly/sshound/releases/download/v0.4.1/sshound-0.4.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "3d9468571b751a922b7130581efd7db563a7a6fab26ccdb0f36e4b88e9b6d345"
     end
   end
 
