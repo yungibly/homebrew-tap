@@ -15,6 +15,7 @@ Or in one step: `brew install yungibly/tap/cubby`.
 | --- | --- |
 | [`cubby`](https://github.com/yungibly/cubby) | Keeps copies of your dotfiles in a store that mirrors your home directory. |
 | [`clibrightness`](https://github.com/yungibly/clibrightness) | Controls ASUS PA249CGV brightness over native USB-C on Apple Silicon macOS. |
+| [`fastshot`](https://github.com/yungibly/fastshot) | Lets coding agents look at web pages with one fast command. Linux. |
 | [`frond`](https://github.com/yungibly/frond) | Terminal reader for old books that opens on a few lines written on this day. |
 | [`lsa`](https://github.com/yungibly/lsa) | ls, augmented: colors, icons, and inline image thumbnails. |
 | [`pica`](https://github.com/yungibly/pica) | Small terminal text editor in the nano and micro family, with Markdown rendered as you write. |
@@ -25,6 +26,8 @@ Install pica with `brew install yungibly/tap/pica`.
 Install lsa with `brew install yungibly/tap/lsa`.
 
 Install frond with `brew install yungibly/tap/frond`.
+
+Install fastshot with `brew install yungibly/tap/fastshot` (Linux only for now).
 
 Install clibrightness with `brew install yungibly/tap/clibrightness` (macOS Tahoe
 or later, Apple Silicon).
