@@ -2,29 +2,29 @@
 class Sshound < Formula
   desc "Play audio files from a remote shell and hear them on your own machine"
   homepage "https://github.com/yungibly/sshound"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     depends_on macos: :sonoma
 
     on_arm do
-      url "https://github.com/yungibly/sshound/releases/download/v0.3.0/sshound-0.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "73bf5037d1bc4ce2b6b0756d54d25d50051c5f7597ab0fa003cfed5c21e12b1b"
+      url "https://github.com/yungibly/sshound/releases/download/v0.4.0/sshound-0.4.0-aarch64-apple-darwin.tar.gz"
+      sha256 "d6022f32afc7a78cf4bbac8df20f5b647949c70552d3998111b356b4e9a0de0e"
     end
     on_intel do
-      url "https://github.com/yungibly/sshound/releases/download/v0.3.0/sshound-0.3.0-x86_64-apple-darwin.tar.gz"
-      sha256 "b7f2288065746b4c00914c8459a391a1607e8efaeca72c24e3a19809f8e4f781"
+      url "https://github.com/yungibly/sshound/releases/download/v0.4.0/sshound-0.4.0-x86_64-apple-darwin.tar.gz"
+      sha256 "c8635684be486807fa1f53bb71074766b9ba38c2c1e23331290a0f9e802f36d6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yungibly/sshound/releases/download/v0.3.0/sshound-0.3.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "ca25ee94800f94f3ff9d9693eccbc725ec84aa98e2dde0249ed089d8ae869502"
+      url "https://github.com/yungibly/sshound/releases/download/v0.4.0/sshound-0.4.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "81cd1f820866b73f52f1c71c8da79b69b026d9287e178027d9ecae98037d3a8f"
     end
     on_intel do
-      url "https://github.com/yungibly/sshound/releases/download/v0.3.0/sshound-0.3.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "db840fd1cca5b2fbf71d054e48bce6abf1b687a0f0d94f689e547cc2263b61ba"
+      url "https://github.com/yungibly/sshound/releases/download/v0.4.0/sshound-0.4.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "ed3a5173f95c61628867146b4724d0d52eee7ba53e2a2e2dfdbe5686368a5786"
     end
   end
 
@@ -35,8 +35,8 @@ class Sshound < Formula
 
   def caveats
     <<~EOS
-      Common audio formats (WAV, FLAC, MP3, OGG, AAC/MP4, ALAC, AIFF) decode
-      built-in. For other formats, install ffmpeg on the machine with the files:
+      Common audio formats (WAV, FLAC, MP3, OGG, Opus, AAC/MP4, ALAC, AIFF)
+      decode built-in. For other formats, install ffmpeg on the machine with the files:
         brew install ffmpeg
       The listener (`sshound listen`) does not need it.
     EOS
