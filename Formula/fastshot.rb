@@ -2,9 +2,9 @@
 class Fastshot < Formula
   desc "Lets coding agents look at web pages with one fast command"
   homepage "https://github.com/yungibly/fastshot"
-  url "https://github.com/yungibly/fastshot/releases/download/v0.2.2/fastshot.tar.gz"
-  version "0.2.2"
-  sha256 "374e42ef545117f8809ec2c2bf9f154116bfc5a44f0edf2069a98d775c6ef594"
+  url "https://github.com/yungibly/fastshot/releases/download/v0.3.0/fastshot.tar.gz"
+  version "0.3.0"
+  sha256 "af8c40887ca95a39b2689b6dd3f889b5bf1c6e063b64584c47a4e04997f3e25c"
   license "MIT"
 
   depends_on :linux
