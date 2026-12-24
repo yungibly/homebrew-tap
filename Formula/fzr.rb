@@ -2,28 +2,28 @@
 class Fzr < Formula
   desc "Fuzzy finder that works like fzf, only faster"
   homepage "https://github.com/yungibly/fzr"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/yungibly/fzr/releases/download/v0.1.0/fzr-0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "d89a0c9c04a98a4c6c4033b349f2fc3ddd8fdc9bf57432be96fbf3b77d8d5bfd"
+      url "https://github.com/yungibly/fzr/releases/download/v0.2.0/fzr-0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "cae083d6e8543622419f89558836467df8bfc824f91d239e0abb42d147100be1"
     end
     on_intel do
-      url "https://github.com/yungibly/fzr/releases/download/v0.1.0/fzr-0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "1af2f03d91f7ca77583d5c3b601ceff14c47e08aa2b52a738ab08160e870e1ea"
+      url "https://github.com/yungibly/fzr/releases/download/v0.2.0/fzr-0.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "ebda37e514bc973a72e62dc0aa2a1d441be8e1247d9f05f6c3705afa550d74e9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yungibly/fzr/releases/download/v0.1.0/fzr-0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "75ff0e2ee95a8cbc0f338578ce12dad3c0805855b271d789b005334184aec591"
+      url "https://github.com/yungibly/fzr/releases/download/v0.2.0/fzr-0.2.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c5ef21f9ea566228c5bf4f5a6aa95b8d2f2cc1d25c36271d4e44a6a9bb036142"
     end
     on_intel do
-      url "https://github.com/yungibly/fzr/releases/download/v0.1.0/fzr-0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "29295b3fb471ff2c0096181452b4db0e614d5f881eb84df1cedab3b45e09a4dc"
+      url "https://github.com/yungibly/fzr/releases/download/v0.2.0/fzr-0.2.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a8eab33cd58500db29a0c85f0bd957923b73530eb52d39859d061e3ed51c558e"
     end
   end
 
