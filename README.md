@@ -21,6 +21,7 @@ Or in one step: `brew install yungibly/tap/cubby`.
 | [`lsa`](https://github.com/yungibly/lsa) | ls, augmented: colors, icons, and inline image thumbnails. |
 | [`pica`](https://github.com/yungibly/pica) | Small terminal text editor in the nano and micro family, with Markdown rendered as you write. |
 | [`sshound`](https://github.com/yungibly/sshound) | Plays audio files from a remote shell through the speakers of the machine you ssh'd in from. |
+| [`tuipeek`](https://github.com/yungibly/tuipeek) | Eyes and hands for coding agents that build terminal apps. |
 
 Install pica with `brew install yungibly/tap/pica`.
 
@@ -37,6 +38,8 @@ or later, Apple Silicon).
 
 Install sshound with `brew install yungibly/tap/sshound`, on both the machine
 with the audio files and the one you listen on.
+
+Install tuipeek with `brew install yungibly/tap/tuipeek`.
 
 Each formula is written and updated by its own project's release workflow when a
 version is tagged, so the files in `Formula/` are never edited by hand.
