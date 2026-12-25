@@ -2,29 +2,29 @@
 class Promptly < Formula
   desc "Procedural generative art for your zsh prompt"
   homepage "https://github.com/yungibly/promptly"
-  version "0.9.0"
+  version "0.10.0"
 
   on_macos do
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/yungibly/promptly/releases/download/v0.9.0/promptly-0.9.0-aarch64-apple-darwin.tar.gz"
-      sha256 "f3e6f31d8f0a01103f739cba31291c701b68678a090c699d732c92a21af32ae2"
+      url "https://github.com/yungibly/promptly/releases/download/v0.10.0/promptly-0.10.0-aarch64-apple-darwin.tar.gz"
+      sha256 "25d5093094955b90ea834de7b992cf164606f9a17dbb32b3cc0f0ea9175a617d"
     end
     on_intel do
-      url "https://github.com/yungibly/promptly/releases/download/v0.9.0/promptly-0.9.0-x86_64-apple-darwin.tar.gz"
-      sha256 "1e7c3dca3d7f5391c7c372ff8fe5bc9d68b656e1f7f6e20c611fe4887d6af640"
+      url "https://github.com/yungibly/promptly/releases/download/v0.10.0/promptly-0.10.0-x86_64-apple-darwin.tar.gz"
+      sha256 "ecc2bc582d7fc7f2b11240b9aac4c198ec7b456902f49b62d1b85baa9a20db26"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yungibly/promptly/releases/download/v0.9.0/promptly-0.9.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "be5557b079a73458b97fd9f089135cf3d54dcada649302bddf6d5919a4544377"
+      url "https://github.com/yungibly/promptly/releases/download/v0.10.0/promptly-0.10.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "eda1714acc886951852ffa5c24e83028425d2b3b6dd2de22c6661448e49a7a64"
     end
     on_intel do
-      url "https://github.com/yungibly/promptly/releases/download/v0.9.0/promptly-0.9.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "135ed78cdb0461ca9933bc93df360ffe174059c4d7b729766aa47cba7af0c3a8"
+      url "https://github.com/yungibly/promptly/releases/download/v0.10.0/promptly-0.10.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2244b676398d0695833a3538cc133c1feec9c28d8d1abf282393bdc6cc2bffd5"
     end
   end
 
