@@ -19,9 +19,12 @@ Or in one step: `brew install yungibly/tap/cubby`.
 | [`frond`](https://github.com/yungibly/frond) | Terminal reader for old books that opens on a few lines written on this day. |
 | [`fzr`](https://github.com/yungibly/fzr) | Fuzzy finder that works like fzf, only faster. |
 | [`lsa`](https://github.com/yungibly/lsa) | ls, augmented: colors, icons, and inline image thumbnails. |
+| [`peruse`](https://github.com/yungibly/peruse) | Reads ebooks, PDFs and comics in the terminal and remembers your place. |
 | [`pica`](https://github.com/yungibly/pica) | Small terminal text editor in the nano and micro family, with Markdown rendered as you write. |
 | [`sshound`](https://github.com/yungibly/sshound) | Plays audio files from a remote shell through the speakers of the machine you ssh'd in from. |
 | [`tuipeek`](https://github.com/yungibly/tuipeek) | Eyes and hands for coding agents that build terminal apps. |
+
+Install peruse on macOS or Linux with `brew install yungibly/tap/peruse`. Try the included story with `peruse --demo`.
 
 Install pica with `brew install yungibly/tap/pica`.
 
