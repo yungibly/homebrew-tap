@@ -16,6 +16,7 @@ Or in one step: `brew install yungibly/tap/cubby`.
 | [`cubby`](https://github.com/yungibly/cubby) | Keeps copies of your dotfiles in a store that mirrors your home directory. |
 | [`clibrightness`](https://github.com/yungibly/clibrightness) | Controls ASUS PA249CGV brightness over native USB-C on Apple Silicon macOS. |
 | [`fastshot`](https://github.com/yungibly/fastshot) | Lets coding agents look at web pages with one fast command. Linux. |
+| [`feather`](https://github.com/yungibly/feather) | Runs screenshots, scripts and tests in headless Chromium. |
 | [`frond`](https://github.com/yungibly/frond) | Terminal reader for old books that opens on a few lines written on this day. |
 | [`fzr`](https://github.com/yungibly/fzr) | Fuzzy finder that works like fzf, only faster. |
 | [`lsa`](https://github.com/yungibly/lsa) | ls, augmented: colors, icons, and inline image thumbnails. |
@@ -23,6 +24,8 @@ Or in one step: `brew install yungibly/tap/cubby`.
 | [`pica`](https://github.com/yungibly/pica) | Small terminal text editor in the nano and micro family, with Markdown rendered as you write. |
 | [`sshound`](https://github.com/yungibly/sshound) | Plays audio files from a remote shell through the speakers of the machine you ssh'd in from. |
 | [`tuipeek`](https://github.com/yungibly/tuipeek) | Eyes and hands for coding agents that build terminal apps. |
+
+Install Feather with `brew install yungibly/tap/feather`. Run `feather guide` for examples.
 
 Install peruse on macOS or Linux with `brew install yungibly/tap/peruse`. Try the included story with `peruse --demo`.
 
