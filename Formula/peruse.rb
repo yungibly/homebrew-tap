@@ -2,28 +2,28 @@
 class Peruse < Formula
   desc "Quiet terminal reader for books, documents and comics"
   homepage "https://github.com/yungibly/peruse"
-  version "0.3.0"
+  version "0.4.0"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/yungibly/peruse/releases/download/v0.3.0/peruse-Darwin-arm64.tar.gz"
-      sha256 "9abe805a11867f1fde570e9a9df7eba27fc92a2afc67c33cdec4b2ba54269320"
+      url "https://github.com/yungibly/peruse/releases/download/v0.4.0/peruse-Darwin-arm64.tar.gz"
+      sha256 "827203026dfba7ae4a324621f4f2c4d6e17f97b8e3e1bd92d127e06370602c29"
     end
     on_intel do
-      url "https://github.com/yungibly/peruse/releases/download/v0.3.0/peruse-Darwin-x86_64.tar.gz"
-      sha256 "456d3354efc32d164da94fc25971b168c2e322ff34f418e37931600264d989bb"
+      url "https://github.com/yungibly/peruse/releases/download/v0.4.0/peruse-Darwin-x86_64.tar.gz"
+      sha256 "20652a4dd7477ecc19fd8dca576a4c020f363421e5a91bfce530a7b0027a76f4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yungibly/peruse/releases/download/v0.3.0/peruse-Linux-aarch64.tar.gz"
-      sha256 "02d2a5642c2e99fe03b42f631a60994da5043de2fd5cfd0fe5edea770fcd2de4"
+      url "https://github.com/yungibly/peruse/releases/download/v0.4.0/peruse-Linux-aarch64.tar.gz"
+      sha256 "f64cfb9e85a9063caee48befe2df6ba63aeec9e72e5d862d4c415161bdf7cd06"
     end
     on_intel do
-      url "https://github.com/yungibly/peruse/releases/download/v0.3.0/peruse-Linux-x86_64.tar.gz"
-      sha256 "2a6b6e62b83e26e1f78281562c51c896fc1cfef37d466f47139beba8e809d436"
+      url "https://github.com/yungibly/peruse/releases/download/v0.4.0/peruse-Linux-x86_64.tar.gz"
+      sha256 "b8ff6ffb7eac484da138e938af2a6faf535bb3977c6add6394f8009e9a99a877"
     end
   end
 
