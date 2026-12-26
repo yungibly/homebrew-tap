@@ -2,27 +2,27 @@
 class Limn < Formula
   desc "Generate, animate and remix procedural shaders in the terminal"
   homepage "https://github.com/yungibly/limn"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/yungibly/limn/releases/download/v0.2.0/limn-0.2.0-darwin-arm64.tar.gz"
-      sha256 "ab74921962b9693c0945ad65c2c3129bbb1c8682bd0f5900bbb6c2850e2ba244"
+      url "https://github.com/yungibly/limn/releases/download/v0.3.0/limn-0.3.0-darwin-arm64.tar.gz"
+      sha256 "d476fd58121dd732f2db6b966ed08c63fb85404c0c674f60c294457acf1b7620"
     end
     on_intel do
-      url "https://github.com/yungibly/limn/releases/download/v0.2.0/limn-0.2.0-darwin-amd64.tar.gz"
-      sha256 "9d4e0b7b80cb75a2166a5263682917fe666e40260b163e755917056e778228b5"
+      url "https://github.com/yungibly/limn/releases/download/v0.3.0/limn-0.3.0-darwin-amd64.tar.gz"
+      sha256 "0b12b59089ac9771e4b1949da8ab954409ce2776e872ab3493601d9fe063c5a4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yungibly/limn/releases/download/v0.2.0/limn-0.2.0-linux-arm64.tar.gz"
-      sha256 "1b579856712e851fc042112b2971d478b32749a59d45b29fbdfdb01ffc21719b"
+      url "https://github.com/yungibly/limn/releases/download/v0.3.0/limn-0.3.0-linux-arm64.tar.gz"
+      sha256 "199999bfdceff32b6516f02fa415be7083e6a4a68df09bd2e7c5614a9fe4158a"
     end
     on_intel do
-      url "https://github.com/yungibly/limn/releases/download/v0.2.0/limn-0.2.0-linux-amd64.tar.gz"
-      sha256 "2ebbdf5d71e0fa26ff908105c589c0a49db1e93e5ac2cc589a12e76a4df27d42"
+      url "https://github.com/yungibly/limn/releases/download/v0.3.0/limn-0.3.0-linux-amd64.tar.gz"
+      sha256 "77ae630d2a6e22c66231b3b5358053387f440cef84449fddef6a0d455023c5ec"
     end
   end
 
