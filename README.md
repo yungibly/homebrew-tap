@@ -20,6 +20,7 @@ Or in one step: `brew install yungibly/tap/cubby`.
 | [`feather`](https://github.com/yungibly/feather) | Runs screenshots, scripts and tests in headless Chromium. |
 | [`frond`](https://github.com/yungibly/frond) | Terminal reader for old books that opens on a few lines written on this day. |
 | [`fzr`](https://github.com/yungibly/fzr) | Fuzzy finder that works like fzf, only faster. |
+| [`limn`](https://github.com/yungibly/limn) | Generates animated shaders in the terminal and exports images, editable recipes and WebGL shaders. |
 | [`lsa`](https://github.com/yungibly/lsa) | ls, augmented: colors, icons, and inline image thumbnails. |
 | [`peruse`](https://github.com/yungibly/peruse) | Reads ebooks, PDFs and comics in the terminal and remembers your place. |
 | [`pica`](https://github.com/yungibly/pica) | Small terminal text editor in the nano and micro family, with Markdown rendered as you write. |
@@ -36,6 +37,8 @@ Install Feather with `brew install yungibly/tap/feather`. Run `feather guide` fo
 Install peruse on macOS or Linux with `brew install yungibly/tap/peruse`. Try the included story with `peruse --demo`.
 
 Install pica with `brew install yungibly/tap/pica`.
+
+Install limn with `brew install yungibly/tap/limn`. Run `limn`, press Space to pause, then press `s` to save a PNG or `j` to save an editable recipe.
 
 Install lsa with `brew install yungibly/tap/lsa`.
 
