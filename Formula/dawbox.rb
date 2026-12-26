@@ -2,42 +2,36 @@
 class Dawbox < Formula
   desc "Test VST3 builds in a listening window or from a script"
   homepage "https://github.com/yungibly/dawbox"
-  version "0.2.0-rc1"
+  version "0.2.0"
+  license "AGPL-3.0-only"
 
-  url "https://github.com/yungibly/dawbox/archive/84b6c2ddbdbac4a0f0c9cf65b63674bf52f68b24.tar.gz"
-  sha256 "6ac5f80fb279f8b22b5bec0d3d6517aecba6e5020c07c67abd243959e7836a87"
-
-  depends_on "cmake" => :build
-
-  resource "juce" do
-    url "https://github.com/juce-framework/JUCE/archive/d60b7a78030661574a615b586d9325ba7a7fa7dd.tar.gz"
-    sha256 "8237b2976871982eb9107fd67b576d95bf02355d99540a0127c4e7c001ecd9f5"
+  on_macos do
+    on_arm do
+      url "https://github.com/yungibly/dawbox/releases/download/v0.2.0/dawbox-Darwin-arm64.tar.gz"
+      sha256 "d17448268ca985045b25ecd9d2995321ca3127320edf79e84ba584934378af73"
+    end
+    on_intel do
+      url "https://github.com/yungibly/dawbox/releases/download/v0.2.0/dawbox-Darwin-x86_64.tar.gz"
+      sha256 "54e07831d455976f9b26126119bbe0a61d4c9a1444e5d0b1bcea546b49bc3c8e"
+    end
+  end
+  on_linux do
+    on_arm do
+      url "https://github.com/yungibly/dawbox/releases/download/v0.2.0/dawbox-Linux-aarch64.tar.gz"
+      sha256 "24d775f5894c3841679f808222f5a192f70a3ee65502c4e3b07bea3ce84543a4"
+    end
+    on_intel do
+      url "https://github.com/yungibly/dawbox/releases/download/v0.2.0/dawbox-Linux-x86_64.tar.gz"
+      sha256 "be7b573b9b48badde249c03438a4dca240913c37e10e192966e3b6debef6cec7"
+    end
   end
 
   def install
-    resource("juce").stage buildpath/"external/JUCE"
-    ENV["CMAKE_BUILD_PARALLEL_LEVEL"] = "3"
-    if OS.linux?
-      # Use one set of headers and libraries from the host desktop.
-      %w[PKG_CONFIG_LIBDIR PKG_CONFIG_PATH CMAKE_PREFIX_PATH].each { |key| ENV.delete(key) }
-      ENV["CC"] = "/usr/bin/clang"
-      ENV["CXX"] = "/usr/bin/clang++"
-      ENV["PKG_CONFIG"] = "/usr/bin/pkg-config"
-      unless File.executable?(ENV["CXX"]) && File.executable?(ENV["PKG_CONFIG"]) &&
-             Kernel.system(ENV["PKG_CONFIG"], "--exists", "alsa", "freetype2", "fontconfig", "gtk+-x11-3.0", "webkit2gtk-4.1")
-        odie "Install the Linux build packages in https://github.com/yungibly/dawbox#setting-up-on-a-new-machine"
-      end
-    end
-    system "cmake", "-S", ".", "-B", "build", *std_cmake_args
-    system "cmake", "--build", "build", "--target", "dawbox", "dawbox_app", "--parallel", "3"
-    system "bash", "packaging/archive.sh", "build", "--stage-only"
-    package = Pathname(Dir["dist/dawbox-*"].fetch(0))
-    libexec.install package/"dawbox"
-    libexec.install package/(OS.mac? ? "dawbox.app" : "dawbox-gui")
+    libexec.install "dawbox"
+    libexec.install(OS.mac? ? "dawbox.app" : "dawbox-gui")
     bin.install_symlink libexec/"dawbox"
     (libexec/".dawbox-brew").write opt_libexec.to_s
-    doc.install package/"README.md", package/"docs"
-    doc.install package/"LICENSE" if (package/"LICENSE").file?
+    doc.install "README.md", "docs", "LICENSE"
   end
 
   # Move only on upgrade, after the new keg is installed. The rack is
@@ -62,7 +56,7 @@ class Dawbox < Formula
   end
 
   test do
-    assert_equal "dawbox 0.2.0", shell_output("#{bin}/dawbox --version").strip
+    assert_equal "dawbox #{version}", shell_output("#{bin}/dawbox --version").strip
     assert_match (opt_libexec/"Plugins").to_s, shell_output("#{bin}/dawbox plugins")
     (testpath/"silence.json").write '{"tracks":[],"render":{"beats":1}}'
     system bin/"dawbox", "render", "silence.json", "out.wav"
