@@ -15,6 +15,7 @@ Or in one step: `brew install yungibly/tap/cubby`.
 | --- | --- |
 | [`cubby`](https://github.com/yungibly/cubby) | Keeps copies of your dotfiles in a store that mirrors your home directory. |
 | [`clibrightness`](https://github.com/yungibly/clibrightness) | Controls ASUS PA249CGV brightness over native USB-C on Apple Silicon macOS. |
+| [`dawbox`](https://github.com/yungibly/dawbox) | Audition a specific VST3 build or test it from scripts on macOS and Linux. |
 | [`fastshot`](https://github.com/yungibly/fastshot) | Lets coding agents look at web pages with one fast command. Linux. |
 | [`feather`](https://github.com/yungibly/feather) | Runs screenshots, scripts and tests in headless Chromium. |
 | [`frond`](https://github.com/yungibly/frond) | Terminal reader for old books that opens on a few lines written on this day. |
@@ -24,6 +25,11 @@ Or in one step: `brew install yungibly/tap/cubby`.
 | [`pica`](https://github.com/yungibly/pica) | Small terminal text editor in the nano and micro family, with Markdown rendered as you write. |
 | [`sshound`](https://github.com/yungibly/sshound) | Plays audio files from a remote shell through the speakers of the machine you ssh'd in from. |
 | [`tuipeek`](https://github.com/yungibly/tuipeek) | Eyes and hands for coding agents that build terminal apps. |
+
+Dawbox builds locally. Install Xcode on macOS or the [Linux build packages](https://github.com/yungibly/dawbox#setting-up-on-a-new-machine) first.
+Run `brew install yungibly/tap/dawbox` and open the window with `dawbox gui`.
+Quit the app before `brew uninstall dawbox`. Uninstalling deletes the default
+private plugin copies. Keep the original builds and scenarios elsewhere.
 
 Install Feather with `brew install yungibly/tap/feather`. Run `feather guide` for examples.
 
