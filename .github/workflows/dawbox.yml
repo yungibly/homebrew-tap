@@ -47,7 +47,10 @@ jobs:
           '
           export DAWBOX_SELFTEST=1
           if [[ "$RUNNER_OS" == Linux ]]; then
+            profile=$(mktemp -d)
+            export XDG_CACHE_HOME="$profile/cache" XDG_DATA_HOME="$profile/share" XDG_CONFIG_HOME="$profile/config"
             xvfb-run -a dawbox gui > gui.log
+            test -z "$(find "$profile" -iname '*dawbox*' -print -quit)"
           else
             dawbox gui > gui.log
           fi
