@@ -4,8 +4,8 @@ class Dawbox < Formula
   homepage "https://github.com/yungibly/dawbox"
   version "0.2.0-rc1"
 
-  url "https://github.com/yungibly/dawbox/archive/c298dd044f5bf6ef20c643b8d9ebd4d225a9920a.tar.gz"
-  sha256 "76ec721cb6cb5229e5336eb807ae1abb4da1fe781a32ba65ce0bdedc6f601937"
+  url "https://github.com/yungibly/dawbox/archive/84b6c2ddbdbac4a0f0c9cf65b63674bf52f68b24.tar.gz"
+  sha256 "6ac5f80fb279f8b22b5bec0d3d6517aecba6e5020c07c67abd243959e7836a87"
 
   depends_on "cmake" => :build
 
