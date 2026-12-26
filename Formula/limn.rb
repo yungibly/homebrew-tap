@@ -2,27 +2,27 @@
 class Limn < Formula
   desc "Generate, animate and remix procedural shaders in the terminal"
   homepage "https://github.com/yungibly/limn"
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/yungibly/limn/releases/download/v0.4.0/limn-0.4.0-darwin-arm64.tar.gz"
-      sha256 "a6683833967749a43024a789dc29ca0f12f1bb85b2efde66c6831b8210598ada"
+      url "https://github.com/yungibly/limn/releases/download/v0.5.0/limn-0.5.0-darwin-arm64.tar.gz"
+      sha256 "a08982e1a6fb28fa3969a557a4e7af2b9e6324ba986d183a5ff7a84ec9172d43"
     end
     on_intel do
-      url "https://github.com/yungibly/limn/releases/download/v0.4.0/limn-0.4.0-darwin-amd64.tar.gz"
-      sha256 "a5676c84fc8070d31aced07edc86b95db7dc0b1b19e7cea79a6ab3ccdca925f4"
+      url "https://github.com/yungibly/limn/releases/download/v0.5.0/limn-0.5.0-darwin-amd64.tar.gz"
+      sha256 "c1df1a18737bc10b675102e6a1ffc66583205292697b326f10016d1e7833fcdf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yungibly/limn/releases/download/v0.4.0/limn-0.4.0-linux-arm64.tar.gz"
-      sha256 "fe79c73243e558509f57b780dd3eb03fa3d4b9de4dcb7b33f1cc6719333c0e46"
+      url "https://github.com/yungibly/limn/releases/download/v0.5.0/limn-0.5.0-linux-arm64.tar.gz"
+      sha256 "f67747f762a3421f1ea385f4f3ef41d8388e97832082e75d1e0b14a8c4d371ee"
     end
     on_intel do
-      url "https://github.com/yungibly/limn/releases/download/v0.4.0/limn-0.4.0-linux-amd64.tar.gz"
-      sha256 "4cba164830731a8c107a51a993965c34a795e1264b0fed7416f047ce1aadbbba"
+      url "https://github.com/yungibly/limn/releases/download/v0.5.0/limn-0.5.0-linux-amd64.tar.gz"
+      sha256 "4f9675a1b62de14c6398bea454a6b53fc3f721a95273576e32c94caff5d85b59"
     end
   end
 
@@ -44,5 +44,13 @@ class Limn < Formula
     system bin/"limn", "--recipe", "shader.json", "--map", "tide", "--form", "growth~caustics",
                        "--size", "96x64", "-o", "branches.png"
     assert_equal "\x89PNG\r\n\x1a\n".b, File.binread("branches.png", 8)
+    system bin/"limn", "--seed", "5", "--script", "4", "--colony", "11", "--order", "script+colony",
+                       "--memory", "vocabulary", "--remember", "-o", "experiment.json"
+    assert_match "script+colony", shell_output("#{bin}/limn --memory vocabulary --library")
+    system bin/"limn", "--recipe", "experiment.json", "--size", "80x50", "-o", "experiment.png"
+    assert_equal "\x89PNG\r\n\x1a\n".b, File.binread("experiment.png", 8)
+    system bin/"limn", "--seed", "53", "--trials", "12", "--breed", "25", "--result", "4",
+                       "--memory", "off", "-o", "child.json"
+    assert_match '"invention"', File.read("child.json")
   end
 end
