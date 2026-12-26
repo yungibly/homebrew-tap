@@ -1,9 +1,9 @@
 class Feather < Formula
   desc "Drive headless Chromium for screenshots, scripts and tests"
   homepage "https://github.com/yungibly/feather"
-  url "https://github.com/yungibly/feather/releases/download/v0.3.0/feather-cdp-0.3.0.tgz"
-  version "0.3.0"
-  sha256 "022d27a733f2c017472f45b8f5f1a05c7c5eb299e3a30f893335b27358257a8d"
+  url "https://github.com/yungibly/feather/releases/download/v0.4.0/feather-cdp-0.4.0.tgz"
+  version "0.4.0"
+  sha256 "fd811d143a427fb3c6153da20c1b6b292325148b92b4ddfe789a3653bf3f895e"
 
   depends_on "node"
 
