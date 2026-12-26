@@ -2,29 +2,29 @@
 class Promptly < Formula
   desc "Generate one-line zsh and Bash prompts with live shell context"
   homepage "https://github.com/yungibly/promptly"
-  version "0.11.0"
+  version "0.12.0"
 
   on_macos do
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/yungibly/promptly/releases/download/v0.11.0/promptly-0.11.0-aarch64-apple-darwin.tar.gz"
-      sha256 "61991553fa9afddd89f1b4669217a9c1aa8708af474a424614a4c187777ea419"
+      url "https://github.com/yungibly/promptly/releases/download/v0.12.0/promptly-0.12.0-aarch64-apple-darwin.tar.gz"
+      sha256 "74031af85107d47f12b3317aa147fe2616b8c194d94268618c78ceeca7228351"
     end
     on_intel do
-      url "https://github.com/yungibly/promptly/releases/download/v0.11.0/promptly-0.11.0-x86_64-apple-darwin.tar.gz"
-      sha256 "8563b5c55cef163ab8d550b0baa27a1789c2e3b79f89b5bf769b100284e63490"
+      url "https://github.com/yungibly/promptly/releases/download/v0.12.0/promptly-0.12.0-x86_64-apple-darwin.tar.gz"
+      sha256 "9ae4310b0c1e26598f858a6c313ce388b7112515dafbbc76415b44e48b7f44a4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yungibly/promptly/releases/download/v0.11.0/promptly-0.11.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8ade0287931d40ba9f12fe95e2221994676e03cd5b9ad2eb66f68fd38f15543b"
+      url "https://github.com/yungibly/promptly/releases/download/v0.12.0/promptly-0.12.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "bced5a3c003746a38e843fd5d027ff94ffe49f4a75a9b11b5096f2699f82bf40"
     end
     on_intel do
-      url "https://github.com/yungibly/promptly/releases/download/v0.11.0/promptly-0.11.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4f55bcf3f801ccde61fa409de336c17fbc267b2fea0b67a4c7a37ef94e407acc"
+      url "https://github.com/yungibly/promptly/releases/download/v0.12.0/promptly-0.12.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "400a892b869c3dc23d0129aac651effc6efd471d571e5c4d951dadeca925a378"
     end
   end
 
@@ -38,7 +38,7 @@ class Promptly < Formula
   test do
     assert_equal "promptly #{version}", shell_output("#{bin}/promptly --version").strip
     # Keep this test portable to Homebrew environments without a UTF-8 locale.
-    source = shell_output("#{bin}/promptly --seed homebrew --engine prompt --label brew --glyphs ascii")
+    source = shell_output("#{bin}/promptly --shell zsh --seed homebrew --engine prompt --label brew --glyphs ascii")
     assert_match "# Promptly", source
     (testpath/"prompt.zsh").write(source)
     system "zsh", "-fn", testpath/"prompt.zsh"
