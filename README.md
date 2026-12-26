@@ -28,8 +28,11 @@ Or in one step: `brew install yungibly/tap/cubby`.
 | [`sshound`](https://github.com/yungibly/sshound) | Plays audio files from a remote shell through the speakers of the machine you ssh'd in from. |
 | [`tuipeek`](https://github.com/yungibly/tuipeek) | Eyes and hands for coding agents that build terminal apps. |
 
-Dawbox builds locally. Install Xcode on macOS or the [Linux build packages](https://github.com/yungibly/dawbox#setting-up-on-a-new-machine) first.
+Dawbox ships native [binaries and source](https://github.com/yungibly/dawbox/releases)
+for Apple Silicon and Intel Macs, and Arm64 and x86-64 Linux.
 Run `brew install yungibly/tap/dawbox` and open the window with `dawbox gui`.
+The CLI runs headlessly. The Linux window needs [desktop libraries](https://github.com/yungibly/dawbox#get-started).
+To upgrade from the source candidate, quit Dawbox and run `brew update` followed by `brew upgrade dawbox`.
 Quit the app before `brew uninstall dawbox`. Uninstalling deletes the default
 private plugin copies. Keep the original builds and scenarios elsewhere.
 
