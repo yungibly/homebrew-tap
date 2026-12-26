@@ -2,27 +2,27 @@
 class Limn < Formula
   desc "Generate, animate and remix procedural shaders in the terminal"
   homepage "https://github.com/yungibly/limn"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/yungibly/limn/releases/download/v0.3.0/limn-0.3.0-darwin-arm64.tar.gz"
-      sha256 "d476fd58121dd732f2db6b966ed08c63fb85404c0c674f60c294457acf1b7620"
+      url "https://github.com/yungibly/limn/releases/download/v0.4.0/limn-0.4.0-darwin-arm64.tar.gz"
+      sha256 "a6683833967749a43024a789dc29ca0f12f1bb85b2efde66c6831b8210598ada"
     end
     on_intel do
-      url "https://github.com/yungibly/limn/releases/download/v0.3.0/limn-0.3.0-darwin-amd64.tar.gz"
-      sha256 "0b12b59089ac9771e4b1949da8ab954409ce2776e872ab3493601d9fe063c5a4"
+      url "https://github.com/yungibly/limn/releases/download/v0.4.0/limn-0.4.0-darwin-amd64.tar.gz"
+      sha256 "a5676c84fc8070d31aced07edc86b95db7dc0b1b19e7cea79a6ab3ccdca925f4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yungibly/limn/releases/download/v0.3.0/limn-0.3.0-linux-arm64.tar.gz"
-      sha256 "199999bfdceff32b6516f02fa415be7083e6a4a68df09bd2e7c5614a9fe4158a"
+      url "https://github.com/yungibly/limn/releases/download/v0.4.0/limn-0.4.0-linux-arm64.tar.gz"
+      sha256 "fe79c73243e558509f57b780dd3eb03fa3d4b9de4dcb7b33f1cc6719333c0e46"
     end
     on_intel do
-      url "https://github.com/yungibly/limn/releases/download/v0.3.0/limn-0.3.0-linux-amd64.tar.gz"
-      sha256 "77ae630d2a6e22c66231b3b5358053387f440cef84449fddef6a0d455023c5ec"
+      url "https://github.com/yungibly/limn/releases/download/v0.4.0/limn-0.4.0-linux-amd64.tar.gz"
+      sha256 "4cba164830731a8c107a51a993965c34a795e1264b0fed7416f047ce1aadbbba"
     end
   end
 
@@ -36,10 +36,13 @@ class Limn < Formula
     system bin/"limn", "--seed", "2", "--pick", "74", "--ink", "4", "-o", "shader.json"
     system bin/"limn", "--recipe", "shader.json", "--size", "48x32", "-o", "print.png"
     assert_equal "\x89PNG\r\n\x1a\n".b, File.binread("print.png", 8)
-    system bin/"limn", "--recipe", "shader.json", "-o", "shader.frag"
+    system bin/"limn", "--recipe", "shader.json", "--map", "rain/fold", "--zoom", "3", "-o", "shader.frag"
     assert_match "void main()", File.read("shader.frag")
     system bin/"limn", "--recipe", "shader.json", "--field", "koi", "--form", "culture+volume",
                        "--size", "80x50", "-o", "sculpture.png"
     assert_equal "\x89PNG\r\n\x1a\n".b, File.binread("sculpture.png", 8)
+    system bin/"limn", "--recipe", "shader.json", "--map", "tide", "--form", "growth~caustics",
+                       "--size", "96x64", "-o", "branches.png"
+    assert_equal "\x89PNG\r\n\x1a\n".b, File.binread("branches.png", 8)
   end
 end
