@@ -22,6 +22,7 @@ Or in one step: `brew install yungibly/tap/cubby`.
 | [`fzr`](https://github.com/yungibly/fzr) | Fuzzy finder that works like fzf, only faster. |
 | [`limn`](https://github.com/yungibly/limn) | Generates animated shaders in the terminal and exports images, editable recipes and WebGL shaders. |
 | [`lsa`](https://github.com/yungibly/lsa) | ls, augmented: colors, icons, and inline image thumbnails. |
+| [`mote`](https://github.com/yungibly/mote) | A terminal pet that reads the news with you, with local weather and an offline world clock. |
 | [`peruse`](https://github.com/yungibly/peruse) | Reads ebooks, PDFs and comics in the terminal and remembers your place. |
 | [`pica`](https://github.com/yungibly/pica) | Small terminal text editor in the nano and micro family, with Markdown rendered as you write. |
 | [`sshound`](https://github.com/yungibly/sshound) | Plays audio files from a remote shell through the speakers of the machine you ssh'd in from. |
@@ -33,6 +34,8 @@ Quit the app before `brew uninstall dawbox`. Uninstalling deletes the default
 private plugin copies. Keep the original builds and scenarios elsewhere.
 
 Install Feather with `brew install yungibly/tap/feather`. Run `feather guide` for examples.
+
+Install mote with `brew install yungibly/tap/mote` on macOS or Linux. Run `mote` and press Space to warm the egg.
 
 Install peruse on macOS or Linux with `brew install yungibly/tap/peruse`. Try the included story with `peruse --demo`.
 
